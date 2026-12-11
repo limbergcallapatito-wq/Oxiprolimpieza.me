@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo navideño OXIPRO en Santa Cruz, Bolivia. Consulta y realiza tus pedidos de productos de limpieza por WhatsApp.">
+  <meta name="theme-color" content="#123b2b">
+  <title>OXIPRO | Catálogo Navideño</title>
+  <style>
+    :root{--pine:#123b2b;--pine2:#1d5940;--cream:#fffaf0;--gold:#d7ad55;--red:#a93636;--ink:#17251d;--muted:#64736a;--line:#e8e2d5;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55}
+    a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}.top{background:var(--pine);color:#fff;text-align:center;padding:9px 12px;font-size:.9rem}
+    header{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0}.brand{font-weight:950;letter-spacing:.12em;font-size:1.5rem;color:var(--pine);text-decoration:none}.brand span{color:var(--red)}
+    nav{display:flex;gap:20px;align-items:center}nav a{text-decoration:none;font-weight:650;font-size:.93rem}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:12px 19px;background:var(--red);color:white;text-decoration:none;font-weight:800;cursor:pointer;min-height:44px}
+    .hero{background:radial-gradient(circle at 82% 22%,#2b674a 0,#194b36 32%,#103526 76%);color:#fff;overflow:hidden;position:relative}
+    .hero:after{content:"✦  ✧  ✦  ✧  ✦";position:absolute;right:4%;top:12%;color:#e9cb82;font-size:2rem;letter-spacing:1rem;opacity:.65}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center;padding:76px 0 82px}.eyebrow{color:#f0d58f;font-weight:850;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem}
+    h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.02;letter-spacing:-.045em;margin:14px 0 18px}.hero p{font-size:1.1rem;color:#e6eee8;max-width:560px}.hero .btn{margin-top:12px;background:var(--gold);color:#183b2b}
+    .hero-art{min-height:340px;display:grid;place-items:center;position:relative}.gift{width:min(390px,90%);aspect-ratio:1/1;background:linear-gradient(145deg,#fffdf6,#e9e1ce);border-radius:32px;box-shadow:0 25px 65px #061d1480;display:flex;align-items:center;justify-content:center;position:relative;transform:rotate(2deg);color:var(--pine);text-align:center;padding:25px}
+    .gift:before{content:"";position:absolute;inset:16px;border:1px solid #d8c79d;border-radius:23px}.gift-inner{position:relative}.gift .logo{font-size:2.3rem;font-weight:1000;letter-spacing:.12em}.gift .ribbon{font-size:3.3rem;margin:7px}.gift small{display:block;letter-spacing:.15em;color:#8d6a2d;font-weight:800}
+    section{padding:68px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 34px}.section-head .eyebrow{color:var(--red)}h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;color:var(--pine);margin:9px 0 12px;letter-spacing:-.03em}.section-head p{color:var(--muted);margin:0}
+    .deal{background:#f4eddd;border:1px solid #e4d7b9;border-radius:26px;padding:28px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;margin-bottom:35px}.deal-tag{display:inline-block;background:var(--red);color:white;padding:5px 11px;border-radius:30px;font-size:.78rem;font-weight:850}.deal h3{font-size:1.45rem;margin:12px 0 5px;color:var(--pine)}.deal p{margin:0;color:var(--muted)}.price{text-align:center;color:var(--pine);font-weight:900;font-size:2.7rem;white-space:nowrap}.price small{display:block;font-size:.75rem;color:var(--muted);font-weight:650}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:#fff;border:1px solid var(--line);border-radius:22px;padding:23px;box-shadow:0 8px 25px #1b34200a;display:flex;flex-direction:column}.product-visual{height:155px;border-radius:16px;background:linear-gradient(145deg,#f5f0e3,#e5eadf);display:grid;place-items:center;font-size:4.2rem;margin-bottom:18px}.product h3{margin:0 0 7px;color:var(--pine);font-size:1.25rem}.product p{color:var(--muted);margin:0 0 17px;flex:1}.product .btn{width:100%;background:var(--pine2)}
+    .how{background:#123b2b;color:white}.how h2{color:white}.how .section-head p{color:#d8e5dc}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{border:1px solid #ffffff35;border-radius:18px;padding:22px}.step b{display:grid;place-items:center;width:38px;height:38px;background:var(--gold);color:var(--pine);border-radius:50%;margin-bottom:12px}.step p{color:#d8e5dc;margin-bottom:0}
+    .faq{max-width:780px;margin:auto}.faq details{background:white;border:1px solid var(--line);border-radius:14px;padding:17px 19px;margin:10px 0}.faq summary{font-weight:800;color:var(--pine);cursor:pointer}.faq p{color:var(--muted);margin-bottom:0}
+    .final{background:#f4eddd;text-align:center}.final p{color:var(--muted)}.final .btn{margin-top:12px}
+    footer{background:#0c2a1e;color:#dce8df;padding:28px 0;text-align:center;font-size:.9rem}footer strong{color:#fff;letter-spacing:.12em}
+    .float{position:fixed;right:18px;bottom:18px;z-index:8;background:#1eaa61;color:white;border-radius:999px;padding:14px 18px;text-decoration:none;font-weight:850;box-shadow:0 8px 25px #0003}
+    .chat-toggle{position:fixed;right:20px;bottom:82px;z-index:9;border:0;border-radius:50%;width:58px;height:58px;background:var(--gold);color:var(--pine);font-size:1.5rem;box-shadow:0 8px 25px #0003;cursor:pointer}
+    .chat{position:fixed;right:20px;bottom:150px;width:min(340px,calc(100vw - 40px));background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 15px 45px #0003;z-index:9;overflow:hidden;display:none}.chat.open{display:block}.chat-head{background:var(--pine);color:white;padding:14px 16px;font-weight:850}.chat-body{padding:15px;max-height:260px;overflow:auto;font-size:.92rem}.bubble{background:#f1f4ef;border-radius:12px;padding:10px 12px;margin-bottom:10px}.chat-actions{display:grid;gap:8px;padding:0 15px 15px}.chat-actions button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px;text-align:left;cursor:pointer;color:var(--pine);font-weight:700}.chat-note{font-size:.73rem;color:var(--muted);padding:0 15px 14px}
+    @media(max-width:760px){nav{display:none}.hero-grid{grid-template-columns:1fr;padding:55px 0 62px;gap:20px}.hero-art{min-height:250px}.gift{max-width:290px}.deal{grid-template-columns:1fr;text-align:center}.price{font-size:2.3rem}.cards,.steps{grid-template-columns:1fr}.product-visual{height:125px}section{padding:52px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="top">🎄 Temporada navideña OXIPRO · Pedidos directos por WhatsApp</div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="OXIPRO inicio">OXI<span>PRO</span></a>
+    <nav aria-label="Navegación principal"><a href="#catalogo">Catálogo</a><a href="#como-comprar">Cómo comprar</a><a href="#preguntas">Preguntas</a></nav>
+    <a class="navcta" href="https://wa.me/59168884049?text=Hola%20OXIPRO%2C%20quiero%20hacer%20un%20pedido%20navide%C3%B1o.">Pedir por WhatsApp</a>
+  </div></header>
+
+  <main>
+    <section class="hero" id="inicio"><div class="wrap hero-grid">
+      <div><div class="eyebrow">✨ Navidad con OXIPRO</div>
+        <h1>Una limpieza especial para esta Navidad.</h1>
+        <p>Descubre el catálogo OXIPRO y consulta nuestros productos de limpieza. Haz tu pedido de forma sencilla y directa por WhatsApp en Santa Cruz, Bolivia.</p>
+        <a class="btn" href="#catalogo">Ver catálogo navideño →</a>
+      </div>
+      <div class="hero-art" aria-label="Presentación gráfica navideña OXIPRO"><div class="gift"><div class="gift-inner"><div class="logo">OXIPRO</div><div class="ribbon">🎁</div><small>CATÁLOGO NAVIDEÑO</small><p style="color:#53665a;font-weight:700">Limpieza para tu hogar</p></div></div></div>
+    </div></section>
+
+    <section id="catalogo"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Catálogo de temporada</div><h2>Elige tu favorito</h2><p>Consulta disponibilidad y realiza tu pedido directamente con OXIPRO.</p></div>
+      <div class="deal">
+        <div><span class="deal-tag">OFERTA NAVIDEÑA</span><h3>Combo OXIPRO: bicarbonato + percarbonato</h3><p>½ kilo de bicarbonato de sodio + ½ kilo de percarbonato de sodio.</p></div>
+        <div class="price">60 Bs<small>Combo de 1 kilo en total</small><a class="btn" style="margin-top:10px;font-size:.9rem" href="https://wa.me/59168884049?text=Hola%20OXIPRO%2C%20quiero%20pedir%20el%20combo%20navide%C3%B1o%20de%2060%20Bs%3A%201%2F2%20kg%20de%20bicarbonato%20y%201%2F2%20kg%20de%20percarbonato.">Pedir combo</a></div>
+      </div>
+      <div class="cards">
+        <article class="product"><div class="product-visual" aria-hidden="true">🧺</div><h3>Bicarbonato de sodio</h3><p>Disponible en el combo navideño: presentación de ½ kilo. Consulta también por otras presentaciones.</p><a class="btn" href="https://wa.me/59168884049?text=Hola%20OXIPRO%2C%20quisiera%20consultar%20por%20el%20bicarbonato%20de%20sodio.">Consultar por WhatsApp</a></article>
+        <article class="product"><div class="product-visual" aria-hidden="true">✨</div><h3>Percarbonato de sodio</h3><p>Disponible en el combo navideño: presentación de ½ kilo. Consulta disponibilidad y modo de uso.</p><a class="btn" href="https://wa.me/59168884049?text=Hola%20OXIPRO%2C%20quisiera%20consultar%20por%20el%20percarbonato%20de%20sodio.">Consultar por WhatsApp</a></article>
+        <article class="product"><div class="product-visual" aria-hidden="true">🍋</div><h3>Ácido cítrico</h3><p>Producto disponible para consulta. Escríbenos para conocer presentación, disponibilidad y precio.</p><a class="btn" href="https://wa.me/59168884049?text=Hola%20OXIPRO%2C%20quisiera%20consultar%20por%20el%20%C3%A1cido%20c%C3%ADtrico.">Consultar por WhatsApp</a></article>
+      </div>
+    </div></section>
+
+    <section class="how" id="como-comprar"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Compra fácil</div><h2>¿Cómo hacer tu pedido?</h2><p>Tu consulta y pedido se coordinan directamente por WhatsApp.</p></div>
+      <div class="steps"><div class="step"><b>1</b><strong>Elige tus productos</strong><p>Revisa el catálogo y selecciona el combo o producto que te interesa.</p></div><div class="step"><b>2</b><strong>Escríbenos</strong><p>Presiona el botón de WhatsApp y envíanos tu consulta o pedido.</p></div><div class="step"><b>3</b><strong>Coordina tu compra</strong><p>Confirma con OXIPRO la disponibilidad y los detalles de entrega.</p></div></div>
+    </div></section>
+
+    <section id="preguntas"><div class="wrap"><div class="section-head"><div class="eyebrow">Te ayudamos</div><h2>Preguntas frecuentes</h2></div>
+      <div class="faq">
+        <details><summary>¿Qué incluye el combo navideño de 60 Bs?</summary><p>Incluye ½ kilo de bicarbonato de sodio y ½ kilo de percarbonato de sodio, 1 kilo en total.</p></details>
+        <details><summary>¿Cómo consulto por el ácido cítrico?</summary><p>Escríbenos por WhatsApp para consultar presentación, disponibilidad y precio.</p></details>
+        <details><summary>¿Dónde está OXIPRO?</summary><p>OXIPRO está en Santa Cruz, Bolivia. Los detalles de entrega se coordinan por WhatsApp.</p></details>
+        <details><summary>¿Cómo hago un pedido?</summary><p>Usa cualquiera de los botones de WhatsApp de esta página para enviarnos tu consulta o pedido.</p></details>
+      </div>
+    </div></section>
+
+    <section class="final"><div class="wrap"><div class="eyebrow" style="color:var(--red)">OXIPRO · Navidad</div><h2>Haz tu pedido hoy</h2><p>Estamos para atender tus consultas por WhatsApp.</p><a class="btn" href="https://wa.me/59168884049?text=Hola%20OXIPRO%2C%20vengo%20desde%20su%20cat%C3%A1logo%20navide%C3%B1o%20y%20quiero%20hacer%20un%20pedido.">Contactar a OXIPRO</a></div></section>
+  </main>
+  <footer><div class="wrap"><strong>OXIPRO</strong><p>Catálogo navideño · Santa Cruz, Bolivia</p><p>WhatsApp: 68884049</p>© 2026 OXIPRO. Información y pedidos por WhatsApp.</div></footer>
+
+  <button class="chat-toggle" id="chatToggle" aria-label="Abrir asistente OXIPRO" aria-expanded="false">💬</button>
+  <aside class="chat" id="chat" aria-label="Asistente de consultas OXIPRO">
+    <div class="chat-head">Asistente OXIPRO 🎄</div>
+    <div class="chat-body" id="chatBody"><div class="bubble">¡Hola! Soy el asistente de consultas de OXIPRO. ¿En qué puedo ayudarte?</div></div>
+    <div class="chat-actions">
+      <button data-reply="combo">¿Qué incluye el combo de 60 Bs?</button>
+      <button data-reply="citric">Quiero información del ácido cítrico</button>
+      <button data-reply="order">Quiero hacer un pedido</button>
+    </div>
+    <div class="chat-note">Asistente automático básico de demostración. Para respuestas con IA generativa se debe conectar un servicio de IA mediante un backend seguro.</div>
+  </aside>
+  <a class="float" href="https://wa.me/59168884049?text=Hola%20OXIPRO%2C%20quiero%20hacer%20un%20pedido.">WhatsApp</a>
+
+  <script>
+    const toggle=document.getElementById('chatToggle'), chat=document.getElementById('chat'), body=document.getElementById('chatBody');
+    toggle.addEventListener('click',()=>{const open=chat.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
+    const replies={
+      combo:'El combo navideño cuesta 60 Bs e incluye ½ kilo de bicarbonato de sodio + ½ kilo de percarbonato de sodio (1 kilo en total).',
+      citric:'¡Claro! El ácido cítrico está en nuestro catálogo. Escríbenos por WhatsApp para consultar presentación, disponibilidad y precio.',
+      order:'¡Con gusto! Puedes hacer tu pedido directamente por WhatsApp al 68884049. Toca el botón verde de WhatsApp y cuéntanos qué producto deseas.'
+    };
+    document.querySelectorAll('[data-reply]').forEach(button=>button.addEventListener('click',()=>{
+      const user=document.createElement('div');user.className='bubble';user.textContent=button.textContent;body.appendChild(user);
+      const answer=document.createElement('div');answer.className='bubble';answer.textContent=replies[button.dataset.reply];body.appendChild(answer);body.scrollTop=body.scrollHeight;
+    }));
+  </script>
+</body>
+</html>
